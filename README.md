@@ -8,6 +8,14 @@
 
 ---
 
+## Enter the Evidence Board
+
+**[Click here to open the interactive Corkboard →](https://zombie760.github.io/unwarranted-influence/corkboard/)**
+
+130+ named persons. 40+ institutions. 50+ dated events. Drag the board. Pull a thread. Click any pin to see the primary-source citation, archive location, and manuscript chapter cross-reference. Every pin is a filed document.
+
+---
+
 ## About
 
 *Unwarranted Influence* traces the machinery of power across nine centuries — from the 1095 papal bull that launched the First Crusade, through the 1932 Industrielleneingabe that delivered Germany to National Socialism, to the 2026 federal payment infrastructure now under private executive control.
@@ -28,7 +36,7 @@ This book operates on a **prove-it-first** model. The full text and every citati
 
 ## Companion Materials
 
-- **Interactive Evidence Board:** [botwave.app/corkboard/](https://botwave.app/corkboard/)
+- **Interactive Evidence Board:** [zombie760.github.io/unwarranted-influence/corkboard/](https://zombie760.github.io/unwarranted-influence/corkboard/)
 - **News Aggregator:** [BOTWAVEBOMBA](https://botwave.app/botwavebomba/)
 - **Corruption Tracker:** [botwave.app/corruption.html](https://botwave.app/corruption.html)
 
