@@ -14,13 +14,17 @@
 
 Every claim in this manuscript is backed by a named, filed, publicly-verifiable primary source. No "widely reported." No "many believe." The documents speak; the narrator witnesses.
 
-## Files
+## Free vs Paid
 
-| File | Description |
-|------|-------------|
-| `manuscript.md` | Full source manuscript (Markdown) |
-| `UNWARRANTED_INFLUENCE.pdf` | Print-ready PDF |
-| `UNWARRANTED_INFLUENCE_teaser.pdf` | Excerpt/teaser edition |
+This book operates on a **prove-it-first** model. The full text and every citation are free. The formatted artifact is paid.
+
+| File | Price | Why |
+|------|-------|-----|
+| `manuscript.md` | **FREE** | Full source text. Every claim, every citation, every primary-source reference. Inspect before you trust. |
+| `UNWARRANTED_INFLUENCE_teaser.pdf` | **FREE** | 30-page excerpt. The cold open + first three chapters. |
+| `UNWARRANTED_INFLUENCE.pdf` | **$15 on Gumroad** | Print-ready PDF. Formatted, paginated, with full index and appendix. Buy when you're ready to own it. |
+
+> **Gumroad:** [lyfer.gumroad.com/l/unwarranted-influence](https://lyfer.gumroad.com/l/unwarranted-influence) (store coming online — check back if 404)
 
 ## Companion Materials
 
