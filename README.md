@@ -22,9 +22,9 @@ This book operates on a **prove-it-first** model. The full text and every citati
 |------|-------|-----|
 | `manuscript.md` | **FREE** | Full source text. Every claim, every citation, every primary-source reference. Inspect before you trust. |
 | `UNWARRANTED_INFLUENCE_teaser.pdf` | **FREE** | 30-page excerpt. The cold open + first three chapters. |
-| `UNWARRANTED_INFLUENCE.pdf` | **$15 on Gumroad** | Print-ready PDF. Formatted, paginated, with full index and appendix. Buy when you're ready to own it. |
+| `UNWARRANTED_INFLUENCE.pdf` | **$12 on Gumroad** | Print-ready PDF. Formatted, paginated, with full index and appendix. Buy when you're ready to own it. |
 
-> **Gumroad:** [lyfer.gumroad.com/l/unwarranted-influence](https://lyfer.gumroad.com/l/unwarranted-influence) (store coming online — check back if 404)
+> **[Buy the PDF on Gumroad →](https://gringo1904.gumroad.com/l/eooea)**
 
 ## Companion Materials
 
